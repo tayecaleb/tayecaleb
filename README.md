@@ -1,5 +1,11 @@
-- Hi, I’m Ogundeyi Taye Caleb and I am a software developer
-- I develop Web apps such as portfolio, blogs, e-commerce, chatbot, restapi and others. 
-- The languages and frameworks I use in my project are Python, JavaScript, Angular, Reactjs, Django, Bootstrap,css and kivy, kivymd
-- I’m looking forward to work on more project involving web and mobile
-- You can reach me through my email: calebmide@gmail.com
+### Hi, I'm Taye Caleb 👋
+
+Full-stack developer in Lagos, building web apps end to end, from the database to the UI.
+
+**What I'm working on**
+- **AICVJOBS**: an AI-powered career platform (React + TypeScript, Node/Express, PostgreSQL) at [@doyenify](https://github.com/doyenify)
+
+**Stack**
+TypeScript · JavaScript · Python · React · Node.js/Express · Django/DRF · PostgreSQL · Firebase · KivyMD · Railway
+
+📫 calebmide@gmail.com · [LinkedIn](https://linkedin.com/in/tayecaleb)
